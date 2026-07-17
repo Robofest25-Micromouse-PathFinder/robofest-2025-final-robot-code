@@ -1,0 +1,33 @@
+# Arduino build output
+build/
+*.elf
+*.bin
+*.hex
+*.map
+*.eep
+*.lss
+*.sym
+
+# Arduino IDE temporary files
+*.tmp
+*.bak
+*.orig
+*.save
+
+# Local editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Local environment files
+.env
+.env.*
